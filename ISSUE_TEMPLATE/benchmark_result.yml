@@ -1,0 +1,57 @@
+name: Benchmark result
+description: Submit your own measured result for an experiment's benchmark.
+title: "[Benchmark]: "
+labels: ["benchmark"]
+body:
+  - type: markdown
+    attributes:
+      value: "Please report the cold run separately, then 3 warm runs with median and min-max, using identical parameters. Single runs are welcome but are labelled as single runs. Do not paste tokens, API keys, e-mail addresses, account or Drive IDs, local file paths or screenshots with personal data. Redact first."
+  - type: input
+    id: experiment
+    attributes:
+      label: Experiment ID
+      placeholder: HTAI-NNN
+    validations:
+      required: true
+  - type: textarea
+    id: hardware
+    attributes:
+      label: Hardware
+      description: GPU name and total VRAM as reported by the system (for example nvidia-smi), CPU, RAM.
+    validations:
+      required: true
+  - type: textarea
+    id: software
+    attributes:
+      label: Software and model versions
+      description: OS, driver, CUDA, framework versions, model revision or weight hash.
+    validations:
+      required: true
+  - type: textarea
+    id: params
+    attributes:
+      label: Parameters
+      description: Seed, precision, scheduler, steps, resolution, frames/fps, prompt and input file (or link).
+    validations:
+      required: true
+  - type: textarea
+    id: timings
+    attributes:
+      label: Timings (seconds)
+      description: download, load, cold, warm1, warm2, warm3, median, min-max, peak VRAM, peak RAM. Write "Unknown" where not measured.
+    validations:
+      required: true
+  - type: textarea
+    id: errors
+    attributes:
+      label: Errors or OOM
+      description: Report failed runs too. Do not leave them out.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: Parameters were identical across runs.
+          required: true
+        - label: I removed secrets and personal data from everything I pasted.
+          required: true

@@ -1,0 +1,15 @@
+name: Question
+description: Ask about an experiment, its method or its results.
+title: "[Question]: "
+labels: ["question"]
+body:
+  - type: input
+    id: experiment
+    attributes:
+      label: Experiment ID or document
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+    validations:
+      required: true

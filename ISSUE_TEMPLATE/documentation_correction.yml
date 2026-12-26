@@ -1,0 +1,33 @@
+name: Documentation correction
+description: A statement in our docs is wrong, outdated or not supported by its source.
+title: "[Correction]: "
+labels: ["correction"]
+body:
+  - type: markdown
+    attributes:
+      value: "Confirmed corrections are dated and recorded in the changelog; the original statement is not silently replaced. Do not paste tokens, API keys, e-mail addresses, account or Drive IDs, local file paths or screenshots with personal data. Redact first."
+  - type: input
+    id: location
+    attributes:
+      label: File and section
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: Current text (quote it)
+    validations:
+      required: true
+  - type: textarea
+    id: proposed
+    attributes:
+      label: Proposed correction
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: URL of an official source and the date you read it, or your own reproducible measurement.
+    validations:
+      required: true

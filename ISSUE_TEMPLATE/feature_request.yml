@@ -1,0 +1,34 @@
+name: Feature request
+description: Suggest an experiment, a measurement or an improvement to our templates.
+title: "[Request]: "
+labels: ["request"]
+body:
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it matters
+  - type: textarea
+    id: sources
+    attributes:
+      label: Official sources
+      description: Links to official documentation for the product or feature, if any.
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - GPU & Hardware
+        - AI Models
+        - Image Generation
+        - Video Generation
+        - Developer Tools
+        - Voice & Audio
+        - AI Security
+        - AI Automation
+        - Templates / methodology
